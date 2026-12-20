@@ -1,0 +1,100 @@
+B001	Operating Systems Internals and Design Principles	William Stallings	Pearson	4
+B002	Computer Networks	Andrew Tanenbaum	Pearson	5
+B003	Modern Operating Systems	Andrew Tanenbaum	Pearson	5
+B004	Artificial Intelligence A Modern Approach	Stuart Russell	Pearson	7
+B005	Software Engineering	Ian Sommerville	Pearson	2
+B006	Computer Organization and Architecture	William Stallings	Pearson	2
+B007	The C Programming Language	Brian Kernighan	Pearson	8
+B008	Database Systems	Thomas Connolly	Pearson	6
+B009	Digital Design	Morris Mano	Pearson	2
+B010	Compilers Principles Techniques and Tools	Alfred Aho	Pearson	4
+B011	Database System Concepts	Abraham Silberschatz	McGraw-Hill	6
+B012	Data Communications and Networking	Behrouz Forouzan	McGraw-Hill	2
+B013	Discrete Mathematics and Its Applications	Kenneth Rosen	McGraw-Hill	6
+B014	Java The Complete Reference	Herbert Schildt	McGraw-Hill	3
+B015	C++ The Complete Reference	Herbert Schildt	McGraw-Hill	2
+B016	Machine Learning	Tom Mitchell	McGraw-Hill	2
+B017	Theory and Problems of Data Structures	Seymour Lipschutz	McGraw-Hill	5
+B018	Introduction to Algorithms	Thomas Cormen	MIT Press	5
+B019	Deep Learning	Ian Goodfellow	MIT Press	2
+B020	Structure and Interpretation of Computer Programs	Harold Abelson	MIT Press	3
+B021	Operating System Concepts	Abraham Silberschatz	Wiley	2
+B022	Advanced Engineering Mathematics	Erwin Kreyszig	Wiley	6
+B023	Fundamentals of Physics	David Halliday	Wiley	5
+B024	Learning Python	Mark Lutz	O'Reilly	2
+B025	Fluent Python	Luciano Ramalho	O'Reilly	8
+B026	Head First Java	Kathy Sierra	O'Reilly	6
+B027	JavaScript The Good Parts	Douglas Crockford	O'Reilly	2
+B028	Designing Data-Intensive Applications	Martin Kleppmann	O'Reilly	3
+B029	Clean Code	Robert Martin	Prentice Hall	7
+B030	Clean Architecture	Robert Martin	Prentice Hall	7
+B031	Design Patterns	Erich Gamma	Addison-Wesley	6
+B032	The Pragmatic Programmer	Andrew Hunt	Addison-Wesley	2
+B033	Refactoring	Martin Fowler	Addison-Wesley	6
+B034	Algorithms	Robert Sedgewick	Addison-Wesley	6
+B035	Calculus Early Transcendentals	James Stewart	Cengage	5
+B036	Introduction to the Theory of Computation	Michael Sipser	Cengage	2
+B037	Principles of Economics	Gregory Mankiw	Cengage	3
+B038	Nondito Noroke	Humayun Ahmed	Anyaprokash	2
+B039	Shonkhonil Karagar	Humayun Ahmed	Anyaprokash	6
+B040	Deyal	Humayun Ahmed	Anyaprokash	8
+B041	Jochhona O Jononir Golpo	Humayun Ahmed	Anyaprokash	3
+B042	Himu	Humayun Ahmed	Anyaprokash	4
+B043	Debi	Humayun Ahmed	Anyaprokash	5
+B044	Nishithini	Humayun Ahmed	Anyaprokash	3
+B045	Badshah Namdar	Humayun Ahmed	Anyaprokash	6
+B046	Madhyanha	Humayun Ahmed	Anyaprokash	2
+B047	Aguner Poroshmoni	Humayun Ahmed	Anyaprokash	6
+B048	Chilekothar Sepai	Akhteruzzaman Elias	Mowla Brothers	4
+B049	Khoabnama	Akhteruzzaman Elias	Mowla Brothers	6
+B050	Hajar Churashir Maa	Mahasweta Devi	Mowla Brothers	8
+B051	Lal Shalu	Syed Waliullah	Mowla Brothers	7
+B052	Surja Dighal Bari	Abu Ishaque	Mowla Brothers	3
+B053	Kuasha	Qazi Anwar Hussain	Sheba Prokashoni	2
+B054	Dhongsho Pahar	Qazi Anwar Hussain	Sheba Prokashoni	6
+B055	Bharatnatyam	Qazi Anwar Hussain	Sheba Prokashoni	6
+B056	Swarnamriga	Qazi Anwar Hussain	Sheba Prokashoni	7
+B057	Teen Goyenda	Rakib Hassan	Sheba Prokashoni	3
+B058	Sei Somoy	Sunil Gangopadhyay	Ananda Publishers	4
+B059	Prothom Alo	Sunil Gangopadhyay	Ananda Publishers	2
+B060	Purba Paschim	Sunil Gangopadhyay	Ananda Publishers	6
+B061	Manabjamin	Shirshendu Mukhopadhyay	Ananda Publishers	7
+B062	Durbin	Shirshendu Mukhopadhyay	Ananda Publishers	2
+B063	Kalbela	Samaresh Majumdar	Ananda Publishers	6
+B064	Uttoradhikar	Samaresh Majumdar	Ananda Publishers	2
+B065	Kalpurush	Samaresh Majumdar	Ananda Publishers	6
+B066	Feluda Samagra	Satyajit Ray	Ananda Publishers	3
+B067	Professor Shonku	Satyajit Ray	Ananda Publishers	5
+B068	Gitanjali	Rabindranath Tagore	Visva-Bharati	7
+B069	Gora	Rabindranath Tagore	Visva-Bharati	6
+B070	Chokher Bali	Rabindranath Tagore	Visva-Bharati	5
+B071	Shesher Kobita	Rabindranath Tagore	Visva-Bharati	8
+B072	Ghare Baire	Rabindranath Tagore	Visva-Bharati	4
+B073	Pather Panchali	Bibhutibhushan Bandyopadhyay	Mitra and Ghosh	5
+B074	Aparajito	Bibhutibhushan Bandyopadhyay	Mitra and Ghosh	6
+B075	Aranyak	Bibhutibhushan Bandyopadhyay	Mitra and Ghosh	5
+B076	Chander Pahar	Bibhutibhushan Bandyopadhyay	Mitra and Ghosh	4
+B077	Kobi	Tarasankar Bandyopadhyay	Mitra and Ghosh	4
+B078	Pride and Prejudice	Jane Austen	Penguin	3
+B079	Nineteen Eighty-Four	George Orwell	Penguin	8
+B080	Animal Farm	George Orwell	Penguin	3
+B081	The Great Gatsby	F. Scott Fitzgerald	Penguin	7
+B082	Crime and Punishment	Fyodor Dostoevsky	Penguin	8
+B083	War and Peace	Leo Tolstoy	Penguin	3
+B084	Great Expectations	Charles Dickens	Penguin	2
+B085	Jane Eyre	Charlotte Bronte	Penguin	6
+B086	Padma Nadir Majhi	Manik Bandyopadhyay	Bengal Publishers	4
+B087	Devdas	Sarat Chandra Chattopadhyay	M.C. Sarkar	6
+B088	Srikanta	Sarat Chandra Chattopadhyay	M.C. Sarkar	5
+B089	Ekattorer Dinguli	Jahanara Imam	Sandhani Prokashani	4
+B090	Amar Bondhu Rashed	Muhammed Zafar Iqbal	Kakoli Prokashoni	7
+B091	Dipu Number Two	Muhammed Zafar Iqbal	Mowla Brothers	5
+B092	Hangor Nodi Grenade	Selina Hossain	Ananya	4
+B093	Oshomapto Attojiboni	Sheikh Mujibur Rahman	UPL	6
+B094	Jibon Theke Neya	Zahir Raihan	Anupam Prokashani	2
+B095	Hajar Bochhor Dhore	Zahir Raihan	Anupam Prokashani	2
+B096	Sultanas Dream	Begum Rokeya	Penguin	6
+B097	The Alchemist	Paulo Coelho	HarperCollins	5
+B098	Sapiens	Yuval Noah Harari	Harper	3
+B099	A Brief History of Time	Stephen Hawking	Bantam	8
+B100	To Kill a Mockingbird	Harper Lee	J.B. Lippincott	4
